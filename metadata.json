@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Perfect Puzzle",
+  "description": "A multi-level grid-based puzzle game with increasing difficulty and smooth drag-and-drop mechanics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
